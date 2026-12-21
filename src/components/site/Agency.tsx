@@ -9,9 +9,10 @@ export function Agency() {
         <span className="italic text-gold-gradient">cinema-grade</span> airport advertising.
       </h2>
       <p className="mt-5 max-w-2xl text-muted-foreground">
-        SmarAds began by selling out movie screens. We now bring the same
-        release-week discipline — key art, city pacing, opening-weekend weight — to
-        every terminal in the country.
+        SmarAds brings together the impact of cinema advertising and the reach of
+        airport media. With a strong understanding of visual storytelling, campaign
+        planning and multi-city execution, we help brands create memorable
+        advertising experiences across airport environments.
       </p>
 
       <div className="mt-14 grid gap-px overflow-hidden rounded-xl border border-border/70 bg-border/60 sm:grid-cols-2 lg:grid-cols-3">
@@ -21,9 +22,23 @@ export function Agency() {
               {String(i + 1).padStart(2, "0")}
             </span>
             <h3 className="mt-3 text-xl">{w.title}</h3>
+            <p className="mt-1.5 text-sm font-medium text-foreground/90">{w.tagline}</p>
             <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">{w.body}</p>
           </div>
         ))}
+      </div>
+
+      <div className="mt-14 text-center">
+        <p className="font-mono text-xs tracking-[0.3em] text-gold uppercase">
+          Smarter media planning. Cinematic thinking. Seamless execution.
+        </p>
+        <a
+          href="#boarding-pass"
+          className="mt-6 inline-block rounded-full bg-primary px-8 py-3.5 text-sm font-medium text-primary-foreground transition-all hover:scale-[1.02]"
+          style={{ boxShadow: "var(--shadow-glow)" }}
+        >
+          Get your airport media plan
+        </a>
       </div>
     </section>
   );

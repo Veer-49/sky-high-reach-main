@@ -79,67 +79,94 @@ export const airportTypes = [
 ];
 
 export const mediaComparison = [
-  { medium: "Airport", audience: "Affluent SEC A+ flyers", dwell: "90–150 min", skip: "Impossible", recall: "94%", clutter: "Very low" },
-  { medium: "Digital", audience: "Broad, bot-diluted", dwell: "1.7 sec", skip: "1 tap", recall: "24%", clutter: "Extreme" },
-  { medium: "Television", audience: "Mass household", dwell: "20 sec", skip: "Remote / OTT", recall: "38%", clutter: "High" },
-  { medium: "Outdoor", audience: "Commuters at speed", dwell: "3 sec", skip: "Ignored", recall: "31%", clutter: "High" },
-  { medium: "Radio", audience: "In-car, distracted", dwell: "15 sec", skip: "Station change", recall: "22%", clutter: "High" },
-  { medium: "Newspaper", audience: "Ageing readership", dwell: "8 sec", skip: "Page turn", recall: "19%", clutter: "Moderate" },
+  { medium: "Airport", audience: "Domestic and international travellers", attention: "Extended dwell time", skip: "Not digitally skippable", environment: "Premium, high-visibility" },
+  { medium: "Digital", audience: "Online and mobile audiences", attention: "Short, fragmented exposure", skip: "Yes", environment: "Highly competitive" },
+  { medium: "Television", audience: "Household viewers", attention: "Programme-based exposure", skip: "Sometimes", environment: "Shared viewing environment" },
+  { medium: "Outdoor", audience: "Road and pedestrian audiences", attention: "Brief, repeated exposure", skip: "Not digitally skippable", environment: "Location-dependent" },
+  { medium: "Radio", audience: "Commuters and listeners", attention: "Audio-based exposure", skip: "Can change stations", environment: "Often multitasking" },
+  { medium: "Newspaper", audience: "Print readers", attention: "Reading-time dependent", skip: "Can turn the page", environment: "Page and placement dependent" },
+];
+
+export const whyAirport = [
+  {
+    title: "Extended Audience Exposure",
+    body: "Reach passengers during waiting periods across check-in, security, boarding and lounge areas.",
+  },
+  {
+    title: "Premium Audience Environment",
+    body: "Connect with domestic and international travellers across business, leisure and premium travel segments.",
+  },
+  {
+    title: "High-Visibility Placements",
+    body: "Position your brand across terminals, baggage areas, lounges and other strategic airport locations.",
+  },
+  {
+    title: "Multiple Engagement Opportunities",
+    body: "Combine static displays, digital screens, experiential activations and sponsorships to create a stronger brand presence.",
+  },
 ];
 
 export const caseStudies = [
   {
-    client: "A Luxury EV Marque",
+    client: "Luxury Electric Vehicle Campaign",
     format: "T2 Arrivals Domination — BLR + DEL",
-    result: "3,400 test-drive bookings",
-    lift: "+61%",
-    liftLabel: "showroom walk-ins",
     story:
-      "A full arrivals corridor takeover with a charging-bay activation converted landing passengers into test-drive appointments before they reached the taxi rank.",
+      "A full arrivals-corridor takeover combined with a charging-bay brand activation, creating an opportunity to engage passengers and encourage test-drive enquiries as they exited the terminal.",
+    metrics: [
+      { value: "3,400", label: "Test-drive bookings" },
+      { value: "+61%", label: "Showroom walk-ins" },
+    ],
   },
   {
-    client: "A Pan-India Film Studio",
+    client: "Pan-India Film Promotion Campaign",
     format: "Cinematic Trailer Domination — 9 Airports",
-    result: "42M impressions in 18 days",
-    lift: "₹128 Cr",
-    liftLabel: "opening weekend",
     story:
-      "Synchronised digital screen takeovers timed to release week across metro terminals, with baggage-belt branding carrying the film's key art into arrivals.",
+      "A coordinated digital-screen takeover timed around the film's release, supported by baggage-belt branding that extended the campaign's visual presence into airport arrivals.",
+    metrics: [
+      { value: "42M", label: "Reported campaign impressions in 18 days" },
+      { value: "₹128 Cr", label: "Opening-weekend box office collection" },
+    ],
   },
   {
-    client: "A Global Fintech",
+    client: "Global Fintech Brand Campaign",
     format: "Aerobridge + Security Tray Branding",
-    result: "1 in 4 flyers recalled the brand",
-    lift: "2.9x",
-    liftLabel: "app installs",
     story:
-      "Every business traveller physically handled the brand at security screening — the single highest-attention 40 seconds in the passenger journey.",
+      "A combination of aerobridge and security-tray placements designed to bring the brand into passengers' airport journeys, creating repeated opportunities for visibility and engagement.",
+    metrics: [
+      { value: "1 in 4", label: "Flyers reportedly recalled the brand" },
+    ],
   },
 ];
 
 export const whySmarAds = [
   {
-    title: "Direct concessionaire access",
-    body: "Pre-negotiated inventory with airport media concessionaires across 40+ Indian airports. No sub-broker margins, no phantom availability.",
+    title: "Strategic Media Access",
+    tagline: "The right media opportunities. The right locations.",
+    body: "We work with airport media concessionaires and advertising partners to identify suitable inventory, coordinate bookings and secure strategic placements across airport locations.",
   },
   {
-    title: "Cinema DNA",
-    body: "Built by a film-marketing team. We plan airport screens the way a studio plans a release calendar — release-week weight, city-level pacing, star-led key art.",
+    title: "Cinema-Inspired Campaign Planning",
+    tagline: "Built around timing, storytelling and impact.",
+    body: "Our experience in cinema advertising brings a creative approach to airport campaigns. From launch campaigns and promotional creatives to city-level media planning, we help brands make their message stand out.",
   },
   {
-    title: "Creative built for terminals",
-    body: "In-house design studio that treats a 40-ft light box as a canvas, not a resized banner. Every unit is art-directed to its exact viewing distance.",
+    title: "Creative Built for Terminals",
+    tagline: "Designed for the environment. Created to capture attention.",
+    body: "Our creative approach considers screen dimensions, viewing distance, passenger movement and placement visibility to ensure every advertisement works effectively within its airport environment.",
   },
   {
-    title: "Measured, not estimated",
-    body: "Passenger-flow data, dwell mapping and post-campaign recall studies. You get a proof deck, not a photo of your hoarding.",
+    title: "Campaign Monitoring & Reporting",
+    tagline: "Know where your campaign appears and how it performs.",
+    body: "Get campaign installation photographs, available digital display reports and execution updates, along with relevant performance insights wherever measurement is available.",
   },
   {
-    title: "Single-window execution",
-    body: "Permissions, printing, installation, night-shift labour, monitoring photographs and take-down — handled end to end by one team.",
+    title: "End-to-End Campaign Execution",
+    tagline: "One point of coordination. From planning to completion.",
+    body: "From media coordination and permissions to printing, installation, monitoring and campaign closure, we manage the execution process through our media and vendor network.",
   },
   {
-    title: "Rate protection",
-    body: "Annual volume commitments across categories mean our clients consistently buy below published card rates.",
+    title: "Competitive Media Buying",
+    tagline: "Better planning. Smarter media investments.",
+    body: "Our media relationships and campaign coordination help us identify suitable advertising opportunities and negotiate competitive media rates based on location, format, availability and campaign volume.",
   },
 ];

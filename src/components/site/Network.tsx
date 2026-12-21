@@ -37,7 +37,7 @@ export function Network() {
               </button>
             ))}
           </div>
-          <div className="max-h-[26rem] overflow-y-auto">
+          <div>
             <table className="w-full font-mono text-xs">
               <tbody>
                 {rows.map((a) => (

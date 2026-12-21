@@ -16,14 +16,8 @@ const schema = z.object({
 
 const budgets = ["Under ₹10 L", "₹10 L – ₹50 L", "₹50 L – ₹2 Cr", "₹2 Cr +"];
 
-const perks = [
-  "2026 rate card for 40+ Indian airports",
-  "Terminal-wise footfall & dwell data",
-  "Format mock-ups on your own key art",
-  "A costed plan within 24 working hours",
-];
-
 export function LeadForm() {
+  const year = new Date().getFullYear();
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -74,6 +68,13 @@ export function LeadForm() {
     toast.success("Boarding pass issued — the media kit is on its way.");
   }
 
+  const perks = [
+    `${year} rate card for 40+ Indian airports`,
+    "Terminal-wise footfall & dwell data",
+    "Format mock-ups on your own key art",
+    "A costed plan within 24 working hours",
+  ];
+
   const field =
     "w-full rounded-md border border-input bg-background/70 px-3.5 py-3 text-sm outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-gold";
 
@@ -86,7 +87,7 @@ export function LeadForm() {
             Claim your <span className="italic text-gold-gradient">boarding pass</span>.
           </h2>
           <p className="mt-5 max-w-md text-muted-foreground">
-            Tell us the cities you want and we'll send back the 2026 SmarAds Airport
+            Tell us the cities you want and we'll send back the {year} SmarAds Airport
             Media Kit plus a costed plan built around your budget. No obligation, no
             call-centre follow-ups.
           </p>

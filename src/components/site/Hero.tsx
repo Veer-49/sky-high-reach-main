@@ -27,16 +27,16 @@ export function Hero() {
       <div className="relative mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-6 pt-32 pb-20">
         <p className="eyebrow">Gate A1 · Now Boarding · Airport Advertising, India</p>
         <h1 className="mt-6 max-w-3xl text-5xl leading-[0.95] sm:text-7xl md:text-8xl">
-          Your brand,
+          Your brand.
           <br />
-          at <span className="text-gold-gradient italic">30,000 ft</span>
+          At the <span className="text-gold-gradient italic">centre of global</span>
           <br />
-          of attention.
+          attention.
         </h1>
         <p className="mt-7 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-          SmarAds places brands inside India's airports — where the country's most
-          affluent audience sits still for two hours with nothing to skip, scroll
-          past or switch off.
+          SmarAds connects brands with high-value audiences across India's airports —
+          through strategic advertising placements in terminals, lounges, boarding
+          areas and other high-visibility spaces.
         </p>
 
         <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -48,10 +48,10 @@ export function Hero() {
             Get my airport media plan
           </a>
           <a
-            href="#why-airport"
+            href="#formats"
             className="rounded-full border border-border px-7 py-3.5 text-sm text-foreground/90 transition-colors hover:border-gold hover:text-gold"
           >
-            Airport vs. every other medium
+            Explore airport advertising formats
           </a>
         </div>
 
